@@ -3,7 +3,7 @@
 2. Click on the fork button which is at the top right of the page, this step will add this training repository under your user-name.
 3. Clone the forked repository on your desktop: `https://gitlab.com/<your_user_name>/DL-Training`
 
-## Summary Assignments
+## Assignment
 1. Go to the `assignments` folder in the repository.
 2. Change the python file inside the folder and commit the changes as "update".
 3. Add a new python file with any code of your choice and commit the new file as "custom code".
