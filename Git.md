@@ -11,7 +11,9 @@
 5. Make sure to push the changes to the remote repository.
 6. Send the link to your forked project in your batch group.
 
-> **You can refer to the list of basic git commands provided below.**
+> **Note**: Make sure you upload python files (.py) for the code assignment and summary as markdown (.md)
+
+### You can refer to the list of basic git commands provided below
 
 # Basic Git Commands
 <table>
