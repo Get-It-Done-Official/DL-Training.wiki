@@ -1,5 +1,19 @@
-# Basic Git Commands
+# Test your Git knowledge
+1. Go to this project: https://github.com/Get-It-Done-Official/DL-Training
+2. Click on the fork button which is at the top right of the page, this step will add this training repository under your user-name.
+3. Clone the forked repository on your desktop: `https://gitlab.com/<your_user_name>/DL-Training`
 
+## Summary Assignments
+1. Go to the `assignments` folder in the repository.
+2. Change the python file inside the folder and commit the changes as "update".
+3. Add a new python file with any code of your choice and commit the new file as "custom code".
+4. Finally, add a summary of the steps you followed to get to this stage and commit the new file as a "summary".
+5. Make sure to push the changes to the remote repository.
+6. Send the link to your forked project in your batch group.
+
+> **You can refer to the list of basic git commands provided below.**
+
+# Basic Git Commands
 <table>
     <tbody>
         <tr>
@@ -164,4 +178,3 @@
         </tr>
     </tbody>
 </table>
-
